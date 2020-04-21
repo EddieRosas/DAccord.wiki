@@ -46,9 +46,9 @@
 |created_at  |datetime   |not null                      |
 |updated_at  |datetime   |not null                      |
 
-### channel associations
+### channels associations
 
-## channel_messages
+## channels_messages
 
 |Column Name | Data Type |        Details               |
 |------------|:---------:|-----------------------------:|
