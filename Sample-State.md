@@ -77,7 +77,7 @@
           channel_id: 2
       }
     },
-    direct_messages: {
+    directMessages: {
       1: {
           id: 1, 
           body: "hello, friend",
