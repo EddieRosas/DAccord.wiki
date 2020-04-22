@@ -10,7 +10,6 @@
 |created_at	 |datetime   |not null                 |
 |updated_at	 |datetime   |not null                 | 
 
-### users associations
 
 ## servers
 
@@ -22,7 +21,6 @@
 |created_at  |datetime   |not null                      |
 |updated_at  |datetime   |not null                      | 
 
-### servers associations
 
 ## server_memberships
 
@@ -34,7 +32,6 @@
 |created_at  |datetime   |not null                      |
 |updated_at  |datetime   |not null                      |
 
-### server_members associations
 
 ## channels
 
@@ -46,7 +43,6 @@
 |created_at  |datetime   |not null                      |
 |updated_at  |datetime   |not null                      |
 
-### channels associations
 
 ## channels_messages
 
@@ -59,7 +55,6 @@
 |created_at  |datetime   |not null                      |
 |updated_at  |datetime   |not null                      |
 
-### channel_messages associations
 
 ## direct_messages
 
@@ -71,8 +66,3 @@
 |recipient_id |integer    |not null, indexed, foreign key|
 |created_at   |datetime   |not null                      |
 |updated_at   |datetime   |not null                      |
-
-### direct_messages associations 
-
-
-
