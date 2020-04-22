@@ -21,6 +21,7 @@
 |`created_at`|datetime   |not null                      |
 |`updated_at`|datetime   |not null                      | 
 
+* `owner_id` references `users`
 
 ## `server_memberships`
 
@@ -32,6 +33,8 @@
 |`created_at`  |datetime   |not null                      |
 |`updated_at`  |datetime   |not null                      |
 
+* `user_id` references `users`
+* `server_id` references `servers`
 
 ## `channels`
 
@@ -43,6 +46,7 @@
 |`created_at`|datetime   |not null                      |
 |`updated_at`|datetime   |not null                      |
 
+* `server_id` references `servers`
 
 ## `channels_messages`
 
@@ -55,6 +59,8 @@
 |`created_at`  |datetime   |not null                      |
 |`updated_at`  |datetime   |not null                      |
 
+* `channel_id` references `channels`
+* `server_id` references `servers`
 
 ## `direct_messages`
 
@@ -66,3 +72,5 @@
 |`recipient_id`|integer    |not null, indexed, foreign key|
 |`created_at`  |datetime   |not null                      |
 |`updated_at`  |datetime   |not null                      |
+
+* `author_id` and `recipient_id` reference `users`
