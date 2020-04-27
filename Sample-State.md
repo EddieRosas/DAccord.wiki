@@ -96,7 +96,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     messages: ["Message cannot be blank"],
     servers: ["Only admins have the power to do this!"]
   },
