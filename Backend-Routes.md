@@ -24,6 +24,6 @@
 
 ## `messages`
 * `GET /api/servers/:server_id/channels/:channel_id/messages` - returns all the messages of the indicated channel within a particular server
-* `POST /api/servers/:server_id/channels/:channel_id/messages` - creates a message for a particular channel
-* `PATCH /api/servers/:server_id/channels/channel_id/messages/:message_id` - edits a message on a particular channel
-* `DELETE /api/servers/:server_id/channels/channel_id/messages/:message_id` - deletes a message on a particular channel
+* `POST /api/channels/:channel_id/messages` - creates a message for a particular channel
+* `PATCH /api/channels/channel_id/messages/:message_id` - edits a message on a particular channel
+* `DELETE /api/channels/channel_id/messages/:message_id` - deletes a message on a particular channel
