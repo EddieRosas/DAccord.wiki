@@ -31,7 +31,7 @@ The following routes, defined in `App`, will render the main component and any n
   * `ServerIndex`
     * `ServerIndexItem`
   * `ChannelIndex`
-    * `ChannelIndexItem'
+    * `ChannelIndexItem`
   * `ChannelMessageIndex`
     * `ChannelMessageIndexItem`
   * `ServerMemberIndex`
