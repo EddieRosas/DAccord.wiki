@@ -13,7 +13,6 @@
 ## `servers`
 * `GET /api/servers` - returns all servers current user is either an owner or a member of
 * `POST /api/servers` - creates a new server for the user
-* `PATCH /api/servers/:id` - updates a current server only if the server owner id matches the current user's id
 * `DELETE /api/servers/:id` - deletes a server if the server owner id matches the current user's id
 
 ## `channels`
